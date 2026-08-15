@@ -1,0 +1,482 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.top-bar {
+  background: #000;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.social-icons a img {
+  width: 30px;
+  margin-right: 30px;
+}
+
+.nav-bar {
+  background: #f5c400;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 30px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 30px;
+  padding: 5px 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.search-box:hover {
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #000;
+  font-size: 16px;
+  width: 160px;
+  padding: 8px 10px;
+  transition: width 0.4s ease;
+}
+
+.search-input:focus {
+  width: 220px;
+}
+
+.search-input::placeholder {
+  color: #555;
+}
+
+.search-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+  background: #d00000;
+  transform: scale(1.1);
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #000;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #333;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+}
+  footer {
+  background: #000; 
+  color: #fff; 
+  padding: 15px 0;
+  width: 100%;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+footer span {
+  margin-left: 1rem;
+}
+
+.lang-dropdown {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-family: sans-serif;
+}
+
+.lang-btn {
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.lang-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 5px;
+  right: 0;
+  z-index: 10;
+}
+
+.lang-menu a {
+  display: block;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+}
+
+.lang-menu a:hover {
+  background-color: #f0f0f0;
+}
+
+.lang-dropdown:hover .lang-menu {
+  display: block;
+}
+
+.telegram{
+   width: 35px;     
+  height: 35px;    
+  object-fit: contain;
+  transition: transform 0.2s ease; 
+  display: block;      
+  margin-left: 1rem;
+}
+
+.telegram:hover {
+  transform: scale(1.1); 
+}
+
+.instagram{
+  width: 35px;     
+  height: 35px;    
+  object-fit: contain;
+  transition: transform 0.2s ease; 
+  display: block;      
+  margin-left: 22rem;
+   
+}
+
+.instagram:hover{
+  transform: scale(1.1);
+}
+
+
+
+nav a{
+  text-decoration: none;
+  color: #000;
+}
+
+.logo {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: logoFadeIn 1.2s ease forwards;
+}
+
+iframe{
+  width: 100%;
+  height: 100vh;
+  border: none;
+  display: block;
+}
+
+nav a {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideUp 0.6s ease forwards;
+}
+
+nav a:nth-child(1) { animation-delay: 0.3s; }
+nav a:nth-child(2) { animation-delay: 0.5s; }
+nav a:nth-child(3) { animation-delay: 0.7s; }
+nav a:nth-child(4) { animation-delay: 0.9s; }
+
+
+
+.social-icons a img {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: iconIn 0.8s ease forwards;
+}
+
+.social-icons a:nth-child(1) img { animation-delay: 0.4s; }
+.social-icons a:nth-child(2) img { animation-delay: 0.7s; }
+
+.nav-bar nav a {
+  position: relative;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-bar nav a:hover {
+  color: #d00000; 
+}
+
+.nav-bar nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 3px;
+  background: #d00000; 
+  transition: width 0.3s ease;
+  border-radius: 3px;
+}
+
+.nav-bar nav a:hover::after {
+  width: 100%;
+}
+
+.input type {
+  width: 60%;
+  padding: 14px 20px;
+  font-size: 18px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 2px solid rgba(0, 255, 120, 0.5);
+  border-radius: 50px;
+  outline: none;
+  backdrop-filter: blur(8px);
+  transition: all 0.4s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 120, 0.2);
+}
+
+.input type:placeholder {
+  color: #aaa;
+  letter-spacing: 0.5px;
+}
+
+.input type:focus {
+  border-color: #00ff99;
+  box-shadow: 0 0 20px rgba(0, 255, 150, 0.6);
+  background: rgba(0, 0, 0, 0.4);
+  transform: scale(1.02);
+}
+
+.modal {
+  display: none; /* dastlab yashirin */
+  position: fixed;
+  z-index: 999;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%); /* markazga tushuradi */
+  width: 400px;  /* modal kengligi */
+  max-width: 90%;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#select{
+  border: none;
+  background-color: transparent;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+
+
+#select:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.45), 0 0 10px rgba(0,255,0,0.3);
+}
+
+#select:focus {
+    outline: none;
+    border-color: #4dff4d;
+    box-shadow: 0 0 10px #3cff3c;
+}
+
+/* --- O‘rta ekranlar (Tablet) --- */
+@media (max-width: 1024px) {
+  .nav-bar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  nav a {
+    margin: 8px;
+    font-size: 18px;
+  }
+
+  .search-box {
+    width: 95%;
+  }
+
+  .instagram {
+    margin-left: 5rem;
+  }
+}
+
+
+/* --- Kichik ekranlar (Telefonlar) --- */
+@media (max-width: 768px) {
+  .top-bar {
+    justify-content: center;
+  }
+
+  .social-icons a img {
+    margin-right: 15px;
+    width: 25px;
+  }
+
+  .nav-bar {
+    flex-direction: column;
+    padding: 15px;
+    text-align: center;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav a {
+    font-size: 16px;
+    margin: 6px 10px;
+  }
+
+  .search-box {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .search-input {
+    width: 120px;
+    font-size: 14px;
+  }
+
+  .search-input:focus {
+    width: 170px;
+  }
+
+  .instagram,
+  .telegram {
+    margin-left: 0;
+    width: 30px;
+    height: 30px;
+  }
+
+  iframe {
+    height: 60vh;
+  }
+
+  .modal {
+    width: 90%;
+    padding: 15px;
+  }
+}
+
+
+/* --- Juda kichik telefonlar (350px past) --- */
+@media (max-width: 350px) {
+  .logo {
+    font-size: 18px;
+  }
+
+  nav a {
+    font-size: 14px;
+  }
+
+  .search-input {
+    width: 100px;
+  }
+
+  .search-input:focus {
+    width: 130px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.8rem;
+  }
+
+  .course_box {
+    width: 90%;
+  }
+}
+
+
+@keyframes iconIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+@keyframes logoFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+

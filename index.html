@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <div id="playerModal" class="modal">
+  <div class="modal-content">
+    <span class="closeBtn">&times;</span>
+    <div id="modalBody"></div>
+  </div>
+</div>
+  <!-- <header>
+    <div class="top-bar">
+      <div class="social-icons">
+        <a href="https://www.instagram.com/uzgoal_time?igsh=MWM5NHk3d3dsMHNkZg==" target="_blank">
+           <img class="instagram" src="images/instagram (1).png" alt="">
+        </a>
+        
+        
+       <a href="https://t.me/uzgoal_time" target="_blank">
+      <img class="telegram" src="images/free-icon-telegram-2111646 (1).png" alt="">
+</a>
+
+      </div>
+    </div> -->
+
+    <!-- <div class="lang-dropdown">
+  <button class="lang-btn">
+    <img src="https://flagcdn.com/w20/uz.png" alt="UZ flag">
+    O‘zbekcha ▾
+  </button>
+  <div class="lang-menu">
+    <a href="#">
+      <img src="https://flagcdn.com/w20/ru.png" alt="RU flag">
+      Русский
+    </a>
+    <a href="#">
+      <img src="https://flagcdn.com/w20/us.png" alt="US flag">
+      English
+    </a>
+  </div>
+</div> -->
+
+
+
+    <div class="nav-bar">
+      <div class="logo" onclick="loadPage('./base/base.html')">FUTBOL BILAN <span></span></div>
+      <nav>
+        <a href="#" onclick="loadPage('./news/news.html')">Yangiliklar</a>
+        <a href="#" onclick="loadPage('./transfers/transfer.html')">Transferlar</a>
+        <select name="" id="select"  onchange="changeLeague()">
+          <option value="./chempions_liga/chempions_l.html">Chempionlar Ligasi</option>
+          <option value="./Premier_league/premier_l.html">Premier ligasi</option>
+          <option value="./la_liga/laliga.html">La Ligasi</option>
+          <option value="./bundes_liga/bundesliga.html">Bundes Ligasi</option>
+        </select>
+        <!-- <a href="#" onclick="loadPage('./chempions_liga/chempions_l.html')">Chempionlar Ligasi</a>
+        <a href="#" onclick="loadPage('./Premier_league/premier_l.html')">Premier ligasi</a>
+        <a href="#" onclick="loadPage('./la_liga/laliga.html')">La Ligasi</a> -->
+       
+      </nav>
+      <!-- <div class="search-box">
+        <input type="text" placeholder="Search...">
+        <button type="button">🔍</button>
+      </div> -->
+      <div class="search-box">
+      <input id="searchInput" type="text" placeholder="Search..." class="search-input">
+      <button id="searchBtn" type="button" class="search-btn">🔍</button>
+      </div>
+    </div>
+  </header>
+   
+  <iframe class="flayer" id="content" src="base/base.html">
+   
+  </iframe>
+
+  <footer>
+    <span>&copy; 2025 FUTBOL BILAN. Barcha huquqlar himoyalangan.</span>
+       <a href="https://www.instagram.com/uzgoal_time?igsh=MWM5NHk3d3dsMHNkZg==">
+       <img class="instagram" src="images/instagram(1).png" alt="">
+    </a>
+    
+    <a href="https://t.me/uzgoal_time">
+       <img class="telegram" src="images/telegram.png" alt="">
+    </a>
+   
+  </footer>
+<nav>     
+  
+
+
+
+
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
+
